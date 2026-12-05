@@ -1,5 +1,5 @@
 ---
-title: "我的第一篇博客"
+title: "第一篇博客"
 date: 2026-12-05
 draft: false
 tags:
@@ -11,7 +11,7 @@ categories:
 
 # 欢迎来到我的博客
 
-这是我的第一篇博客文章。
+这是第一篇博客文章。
 
 我使用 Hugo 和 GitHub Pages
 搭建了自己的个人博客。

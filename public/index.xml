@@ -9,12 +9,12 @@
     <lastBuildDate>Sat, 05 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>我的第一篇博客</title>
+      <title>第一篇博客</title>
       <link>http://localhost:1313/posts/hello-world/</link>
       <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/posts/hello-world/</guid>
       <description>&lt;h1 id=&#34;欢迎来到我的博客&#34;&gt;欢迎来到我的博客&lt;/h1&gt;
-&lt;p&gt;这是我的第一篇博客文章。&lt;/p&gt;
+&lt;p&gt;这是第一篇博客文章。&lt;/p&gt;
 &lt;p&gt;我使用 Hugo 和 GitHub Pages
 搭建了自己的个人博客。&lt;/p&gt;
 &lt;h2 id=&#34;为什么搭建博客&#34;&gt;为什么搭建博客？&lt;/h2&gt;
