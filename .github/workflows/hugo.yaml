@@ -1,0 +1,80 @@
+
+name: Deploy Hugo Blog to GitHub Pages
+
+# 触发条件
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+# GitHub Actions 权限
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# 防止多个部署任务同时执行
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  # =========================
+  # 1. 构建 Hugo 网站
+  # =========================
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      # 检出 GitHub 仓库
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          submodules: recursive
+          fetch-depth: 0
+
+      # 安装 Hugo Extended
+      - name: Setup Hugo
+        uses: peaceiris/actions-hugo@v3
+        with:
+          hugo-version: latest
+          extended: true
+
+      # 配置 GitHub Pages
+      - name: Setup Pages
+        id: pages
+        uses: actions/configure-pages@v5
+
+      # 构建 Hugo 网站
+      - name: Build Hugo
+        env:
+          HUGO_ENVIRONMENT: production
+          HUGO_ENV: production
+        run: |
+          hugo --minify \
+            --baseURL "${{ steps.pages.outputs.base_url }}/"
+
+      # 上传构建结果
+      - name: Upload Pages Artifact
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: ./public
+
+  # =========================
+  # 2. 部署到 GitHub Pages
+  # =========================
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    runs-on: ubuntu-latest
+
+    needs: build
+
+    steps:
+      # 发布网站
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
