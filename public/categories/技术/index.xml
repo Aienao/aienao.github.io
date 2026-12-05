@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>技术 on Aienao</title>
+    <link>http://localhost:1313/categories/%E6%8A%80%E6%9C%AF/</link>
+    <description>Recent content in 技术 on Aienao</description>
+    <generator>Hugo</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Sat, 05 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="http://localhost:1313/categories/%E6%8A%80%E6%9C%AF/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>我的第一篇博客</title>
+      <link>http://localhost:1313/posts/hello-world/</link>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/posts/hello-world/</guid>
+      <description>&lt;h1 id=&#34;欢迎来到我的博客&#34;&gt;欢迎来到我的博客&lt;/h1&gt;
+&lt;p&gt;这是我的第一篇博客文章。&lt;/p&gt;
+&lt;p&gt;我使用 Hugo 和 GitHub Pages
+搭建了自己的个人博客。&lt;/p&gt;
+&lt;h2 id=&#34;为什么搭建博客&#34;&gt;为什么搭建博客？&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;记录学习过程&lt;/li&gt;
+&lt;li&gt;分享技术知识&lt;/li&gt;
+&lt;li&gt;整理个人经验&lt;/li&gt;
+&lt;/ol&gt;</description>
+    </item>
+  </channel>
+</rss>

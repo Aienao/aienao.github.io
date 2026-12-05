@@ -1,0 +1,28 @@
+baseURL = "https://aienao.github.io/"
+title = "Aienao"
+theme = "PaperMod"
+defaultContentLanguage = "zh-cn"
+languageCode = "zh-CN"
+
+[params]
+  author = "Aienao"
+  description = "blog"
+  ShowReadingTime = true
+  ShowCodeCopyButtons = true
+  ShowToc = true
+
+[params.homeInfoParams]
+  Title = "Aienao"
+  Content = ""
+
+[[menu.main]]
+  identifier = "archives"
+  name = "归档"
+  url = "/archives/"
+  weight = 10
+
+[[menu.main]]
+  identifier = "search"
+  name = "搜索"
+  url = "/search/"
+  weight = 20
