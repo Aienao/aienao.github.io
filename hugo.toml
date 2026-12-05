@@ -1,4 +1,4 @@
-baseURL = "https://aienao.github.io/"
+baseURL = "https://blog.ainoe.com"
 title = "Aienao"
 theme = "PaperMod"
 defaultContentLanguage = "zh-cn"
