@@ -10,6 +10,7 @@ languageCode = "zh-CN"
   ShowReadingTime = true
   ShowCodeCopyButtons = true
   ShowToc = true
+  TocOpen = false
 
 [params.homeInfoParams]
   Title = "Aienao"
@@ -26,3 +27,6 @@ languageCode = "zh-CN"
   name = "搜索"
   url = "/search/"
   weight = 20
+
+[outputs]
+  home = ["HTML", "JSON"]
