@@ -34,8 +34,11 @@ jobs:
         id: pages
         uses: actions/configure-pages@v5
 
-      - name: Build
-        run: hugo --minify --baseURL "${{ steps.pages.outputs.base_url }}/"
+      - name: Build Hugo
+        env:
+          HUGO_ENVIRONMENT: production
+          HUGO_ENV: production
+        run: hugo --minify
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5
