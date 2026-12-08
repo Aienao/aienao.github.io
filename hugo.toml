@@ -7,9 +7,9 @@ languageCode = "zh-CN"
 [params]
   author = "Aienao"
   description = "blog"
-  ShowReadingTime = true
+  ShowReadingTime = false
   ShowCodeCopyButtons = true
-  ShowToc = true
+  ShowToc = false
   TocOpen = false
 
 [params.homeInfoParams]
