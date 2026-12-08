@@ -11,11 +11,13 @@ languageCode = "zh-CN"
   ShowCodeCopyButtons = true
   ShowToc = false
   TocOpen = false
-  assets.favicon = "/favicon.ico"
 
 [params.homeInfoParams]
   Title = "Aienao"
   Content = ""
+
+[params.assets]
+  favicon = "/favicon.ico"
 
 [[menu.main]]
   identifier = "archives"
