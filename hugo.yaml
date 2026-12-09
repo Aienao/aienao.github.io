@@ -158,7 +158,7 @@ params:
   #scheme: Muse
   #scheme: Mist
   #scheme: Pisces
-  scheme: gemini
+  scheme: Gemini
 
   # 开启暗模式
   # Dark Mode
