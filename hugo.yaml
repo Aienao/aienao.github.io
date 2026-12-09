@@ -207,7 +207,7 @@ params:
     sidebar: false
     # 文章底部显示
     # Show in post footer
-    post: true
+    post: false
     # 是否为 AI 撰写
     # Is AI write or not
     byai: false
@@ -565,7 +565,7 @@ params:
   # Post edit
   # Easily browse and edit blog source code online.
   postEdit:
-    enable: true
+    enable: false
     url: https://github.com/user-name/repo-name/tree/branch-name/subdirectory-name/
 
 
