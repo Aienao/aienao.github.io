@@ -465,13 +465,13 @@ params:
   # Post meta display settings
   postMeta:
     # 是否开启各元素的文字显示 
-    itemText: false
+    itemText: true
     created: true
     updated:
       enable: true
       anotherDay: true
-    categories: true
-    wordCount: true
+    categories: false
+    wordCount: false
     readTime: false
     # 是否开启评论数显示
     comments: 
