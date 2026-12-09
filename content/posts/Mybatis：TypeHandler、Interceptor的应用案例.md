@@ -5,7 +5,7 @@ draft: false
 categories:
   - CODING
 ---
- 
+
 > `TypeHandler`、`Interceptor`是`Mybatis`中的两种接口。`TypeHandler`是类型转换器，负责`JDBC`类型与`Java`类型之间的转换；`Interceptor`是拦截器，允许开发者在`SQL`执行前后添加自己的逻辑。本文为这两种接口分别给出应用案例。
 
 ## TypeHandler
