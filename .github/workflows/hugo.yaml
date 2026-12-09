@@ -34,6 +34,12 @@ jobs:
         id: pages
         uses: actions/configure-pages@v5
 
+      - name: Install Dart Sass
+        run: sudo snap install dart-sass
+
+      - name: Verify Dart Sass
+        run: sass --embedded --version
+
       - name: Build Hugo
         env:
           HUGO_ENVIRONMENT: production
