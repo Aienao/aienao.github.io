@@ -1,9 +1,14 @@
 ---
 title: "📋XXX的特产清单😋"
+description: "📋XXX的特产清单😋"
+
+lastmod: 2026-03-05
 date: 2026-03-05
-draft: false
+
 categories:
-  - FRAGMENT
+- FRAGMENT
+
+weight: 2
 ---
 
 > 此文旨在记录兴国县各乡镇的特产，持续更新中✍️......
