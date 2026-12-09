@@ -168,8 +168,8 @@ params:
   # 站点基本信息
   # Site Information Settings
   author: Aienao
-  subtitle: blog
-  description: blog
+  subtitle:
+  description:
   keywords:
 
   # 不同尺寸站点图标
@@ -465,7 +465,7 @@ params:
   # Post meta display settings
   postMeta:
     # 是否开启各元素的文字显示 
-    itemText: true
+    itemText: false
     created: true
     updated:
       enable: true
