@@ -66,10 +66,10 @@ markup:
 
 # 站点文章导航文件
 # Site map of all articles
-sitemap:
-  filename: "sitemap.xml"
-  changefreq: "weekly"
-  priority: 0.5
+#sitemap:
+  #filename: "sitemap.xml"
+  #changefreq: "weekly"
+  #priority: 0.5
 
 outputFormats:
   RSS:
