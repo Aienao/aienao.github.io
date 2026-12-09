@@ -1,9 +1,11 @@
 ---
 title: "CountDownLatch、CyclicBarrier、Phaser的含义与使用场景"
-date: 2023-02-19
-draft: false
+description: "CountDownLatch、CyclicBarrier、Phaser的含义与使用场景"
+lastmod: 2023-02-19T21:46:25+08:00
+date: 2023-02-19T21:46:25+08:00
 categories:
   - CODING
+weight: 2
 ---
 
 > CountDownLatch、CyclicBarrier、Phaser都是J.U.C包中控制线程调度的工具类，并且功能上一脉相承又层层递进，它们在一些经典的多线程场景中发挥着重要的作用。

@@ -1,9 +1,11 @@
 ---
-title: "Maven的重要知识点"
-date: 2022-02-12
-draft: false
+title: "Maven重要知识点"
+description: "Maven重要知识点"
+lastmod: 2022-02-18T21:46:25+08:00
+date: 2022-02-18T21:46:25+08:00
 categories:
   - CODING
+weight: 2
 ---
 
 > 初学J2EE时都会学习Maven，但工作后未必需要自己去维护依赖，导致对Maven的认知还仅限于追加`dependency`标签。工作几年后再系统性地回顾Maven，发现有些知识点至关重要，它们能帮助自己维护依赖时做到有的放矢。
