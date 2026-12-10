@@ -514,14 +514,14 @@ params:
 
   # 文章底部的设置
   # Post footer settings
-  postFooter:
+  #postFooter:
     # 通过线条将文章和捐赠等信息隔开，并在线条上添加提示信息
     # Use line to separate post and reward etc other information
     # and add tip title on line.
-    endLineTip: "~ 我可是有底线的哟 ~"
+    #endLineTip: "~ 我可是有底线的哟 ~"
     # 是否使用小图标，默认使用 # 符号表示标签
     # Use icon instead of the symbol # to indicate the tag
-    tagIcon: true
+    #tagIcon: true
 
   # 捐赠信息设置
   # Donate (Sponsor) settings.
