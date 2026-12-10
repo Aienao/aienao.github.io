@@ -131,11 +131,6 @@ menus:
       pageRef: /
       pre: home
       weight: 1
-    - identifier: about
-      name: 关于
-      pageRef: /about
-      pre: user
-      weight: 2
 
 #-----------------------------------------
 # Hugo NexT 主题参数配置
