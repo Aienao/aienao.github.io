@@ -518,7 +518,7 @@ params:
     # 通过线条将文章和捐赠等信息隔开，并在线条上添加提示信息
     # Use line to separate post and reward etc other information
     # and add tip title on line.
-    endLineTip: ""
+    #endLineTip: ""
     # 是否使用小图标，默认使用 # 符号表示标签
     # Use icon instead of the symbol # to indicate the tag
     tagIcon: true
