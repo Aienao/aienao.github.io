@@ -16,23 +16,22 @@ weight: 2
 
 Maven定义了几种依赖关系，分别是`compile`、`test`、`runtime`、`provided`
 
-| scope | 说明  | 示例  |
-| --- | --- | --- |
-| compile | 编译时需要用到该jar包（默认） | commons-logging |
-| test | 编译Test时需要用到该jar包 | junit |
-| runtime | 编译时不需要，但运行时需要用到 | mysql（mysql驱动在编译时并不需要） |
+| scope    | 说明                                          | 示例                                                                                                              |
+| -------- | --------------------------------------------- | ----------------------------------------------------------------------------------------------------------------- |
+| compile  | 编译时需要用到该jar包（默认）                 | commons-logging                                                                                                   |
+| test     | 编译Test时需要用到该jar包                     | junit                                                                                                             |
+| runtime  | 编译时不需要，但运行时需要用到                | mysql（mysql驱动在编译时并不需要）                                                                                |
 | provided | 编译时需要用到，但运行时由JDK或某个服务器提供 | servlet-api（Servlet服务器内置了相关的jar，所以运行时不需要，但是写servlet时需要继承HttpServlet，所以编译时需要） |
 
 ### SNAPSHOT
 
 对于某个依赖，Maven只需要3个变量即可唯一确定某个jar包：
 
--   groupId：属于组织的名称，类似Java的包名
-    
--   artifactId：该jar包自身的名称，类似Java的类名
-    
--   version：该jar包的版本
-    
+- groupId：属于组织的名称，类似Java的包名
+
+- artifactId：该jar包自身的名称，类似Java的类名
+
+- version：该jar包的版本
 
 通过上述3个变量，即可唯一确定某个jar包。Maven通过对jar包进行PGP签名确保任何一个jar包一经发布就无法修改，修改已发布jar包的唯一方法是发布一个新版本。因此，某个jar包一旦被Maven下载过，即可永久地安全缓存在本地。
 

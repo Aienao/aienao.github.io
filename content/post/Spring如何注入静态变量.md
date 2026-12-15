@@ -12,42 +12,46 @@ weight: 2
 
 ### 方法一
 
-    @Component
-    public class ConfigManager {
-        private static ConfigMapper configMapper;
-        @Autowired
-        public void setConfigMapper(ConfigMapper _configMapper) {
-            configMapper = _configMapper;
-        }
-        public static String getConfig(ITenantConfig tenantConfig) {
-            ConfigVo configVo = configMapper.getConfigByKey(tenantConfig.getKey());
-            if (configVo != null) {
-                return configVo.getValue();
-            }
-            return tenantConfig.getValue();
-        }
+```java
+@Component
+public class ConfigManager {
+    private static ConfigMapper configMapper;
+    @Autowired
+    public void setConfigMapper(ConfigMapper _configMapper) {
+        configMapper = _configMapper;
     }
+    public static String getConfig(ITenantConfig tenantConfig) {
+        ConfigVo configVo = configMapper.getConfigByKey(tenantConfig.getKey());
+        if (configVo != null) {
+            return configVo.getValue();
+        }
+        return tenantConfig.getValue();
+    }
+}
+```
 
 > 值得注意的是，ConfigMapper并没有被标记为@Component、@Service却同样能被注入，前提是ConfigMapper被注入的类自身要被标记为@Component、@Service
 
 ### 方法二
 
-    @Component
-    public class TestClass {
-       private static AutowiredTypeComponent component;
-    
-       @Autowired
-       private AutowiredTypeComponent autowiredComponent;
-    
-       @PostConstruct
-       private void init() {
-          component = this.autowiredComponent;
-       }
-    
-       public static void testMethod() {
-          component.callTestMethod();
-       }
-    }
+```java
+@Component
+public class TestClass {
+   private static AutowiredTypeComponent component;
+
+   @Autowired
+   private AutowiredTypeComponent autowiredComponent;
+
+   @PostConstruct
+   private void init() {
+      component = this.autowiredComponent;
+   }
+
+   public static void testMethod() {
+      component.callTestMethod();
+   }
+}
+```
 
 ## Reference
 

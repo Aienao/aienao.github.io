@@ -54,7 +54,7 @@ Atlantic Seven官网中并没有明确标注其发行日期，为了弄清楚，
 
 [不能说的秘密（上）- CCTV](https://tv.cctv.com/2010/05/08/VIDE1355511228021317.shtml?spm=C59377.PaYxo38Su2eI.Euhsi4WRe8bD.257)
 
-[【放送文化】CCTV-10科教频道 讲述中场广告 2007.11.3期 - 哔哩哔哩](<https://www.bilibili.com/video/BV1414y1o7Pe/?share_source=copy_web>)
+[【放送文化】CCTV-10科教频道 讲述中场广告 2007.11.3期 - 哔哩哔哩](https://www.bilibili.com/video/BV1414y1o7Pe/?share_source=copy_web)
 
 [CCTV-人文探索子网-讲述](https://2008.cctv.com/program/js/28/index.shtml)
 
