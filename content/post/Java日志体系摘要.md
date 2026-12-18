@@ -1,11 +1,12 @@
 ---
 title: "Java日志体系摘要"
 description: "Java日志体系摘要"
-lastmod: 2022-02-18T21:46:25+08:00
-date: 2022-02-18T21:46:25+08:00
+date: 2022-02-18
+lastmod: 2022-02-18
 categories:
   - CODING
 weight: 2
+expand: false
 ---
 
 > Java存在好几种日志框架，刚学Java以及初入职场时，可能会一头雾水，只知道调用API，而对背后的日志体系与规范完全不了解。Reference中引用的文章就对Java日志体系做了很好的总结，本文结合自身工作经历对其中的知识点做一些简要记录。

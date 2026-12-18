@@ -1,11 +1,12 @@
 ---
 title: "免安装版JDK制作"
 description: "免安装版JDK制作"
-lastmod: 2021-02-18T21:46:25+08:00
-date: 2021-02-18T21:46:25+08:00
+date: 2021-02-18
+lastmod: 2021-02-18
 categories:
   - CODING
 weight: 2
+expand: false
 ---
 
 > 注意！此方法仅使用jdk-8u161-windows-x64进行过测试，其余版本不保证成功

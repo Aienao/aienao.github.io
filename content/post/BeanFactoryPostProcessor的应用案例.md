@@ -1,11 +1,12 @@
 ---
 title: "BeanFactoryPostProcessor的应用案例"
 description: "BeanFactoryPostProcessor的应用案例"
-lastmod: 2022-01-17T21:46:25+08:00
-date: 2022-01-17T21:46:25+08:00
+date: 2022-01-17
+lastmod: 2022-01-17
 categories:
   - CODING
 weight: 2
+expand: false
 ---
 
 > 我们都知道`BeanFactoryPostProcessor`是`Spring`的扩展点之一，它允许在`Bean`实例化之前对`Bean`的定义进行修改，本文结合自身工作经历对其实际应用进行简单讲解。

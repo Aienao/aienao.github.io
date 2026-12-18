@@ -1,11 +1,12 @@
 ---
 title: "Spring如何注入静态变量"
 description: "Spring如何注入静态变量"
-lastmod: 2022-01-19T21:46:25+08:00
-date: 2022-01-19T21:46:25+08:00
+date: 2022-01-19
+lastmod: 2022-01-19
 categories:
   - CODING
 weight: 2
+expand: false
 ---
 
 > 有些时候，我们需要将bean作为静态变量注入到类中，但是Spring本身不支持这么做，本文列举了两种变通的方法。
