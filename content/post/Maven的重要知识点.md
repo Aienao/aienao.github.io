@@ -42,13 +42,13 @@ Maven定义了几种依赖关系，分别是`compile`、`test`、`runtime`、`pr
 
 引入依赖时可能需要考虑一些额外情况，此时就要用到`<dependency>`下的一些子标签。
 
-#### exclusions
+### exclusions
 
 实际项目中会引入大量的依赖，极有可能出现重复依赖的情况，例如A依赖C，B也依赖C，这两个C也许版本并不相同，此时就需要在A或B的`<dependency>`中声明`<exclusions>`来排除掉依赖C。
 
 除了避免重复依赖的问题，`<exclusions>`的意义还在于：我们想要自己引入某个依赖B，但是依赖A本身也引入了B，这就导致B被依赖传递到项目中了，我们不想要这个被传递过来的B，那么就需要在A中`<exclusions>`掉B，然后自己声明一个B来引入。
 
-#### optional
+### optional
 
 `<optional>true</optional>`表示这个依赖是可选的，也就是说，它不会传递给依赖本项目的其他项目，这样可以避免不必要的依赖传递和冲突。举例来说，如果项目A使用的日志实现框架是log4j，但是依赖A的项目B想用logback，那么A就应该把自己的log4j设置为`<optional>true</optional>`，这样B在引入A时，就不会把log4j也引入了。
 
