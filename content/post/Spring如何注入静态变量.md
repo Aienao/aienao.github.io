@@ -11,7 +11,7 @@ expand: false
 
 > 有些时候，我们需要将bean作为静态变量注入到类中，但是Spring本身不支持这么做，本文列举了两种变通的方法。
 
-### 方法一
+## 方法一
 
 ```java
 @Component
@@ -33,7 +33,7 @@ public class ConfigManager {
 
 > 值得注意的是，ConfigMapper并没有被标记为@Component、@Service却同样能被注入，前提是ConfigMapper被注入的类自身要被标记为@Component、@Service
 
-### 方法二
+## 方法二
 
 ```java
 @Component
