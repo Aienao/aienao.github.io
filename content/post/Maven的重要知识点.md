@@ -11,7 +11,7 @@ expand: false
 
 > 初学J2EE时都会学习Maven，但工作后未必需要自己去维护依赖，导致对Maven的认知还仅限于追加`dependency`标签。工作几年后再系统性地回顾Maven，发现有些知识点至关重要，它们能帮助自己维护依赖时做到有的放矢。
 
-### 依赖关系
+## 依赖关系
 
 引入依赖前，我们需要清楚应该采用何种依赖关系，虽然大部分依赖的`scope`都会设置为`complie`，但还有一些依赖需要设置为其它类型，一旦设置错误可能会出现BUG。举例来说，如果`servlet-api`的`scope`是`complie`，那么`servlet-api`就会被打到项目的jar里，进而导致与`Tomcat`内置的`servlet-api`产生冲突。
 
@@ -24,7 +24,7 @@ Maven定义了几种依赖关系，分别是`compile`、`test`、`runtime`、`pr
 | runtime  | 编译时不需要，但运行时需要用到                | mysql（mysql驱动在编译时并不需要）                                                                                |
 | provided | 编译时需要用到，但运行时由JDK或某个服务器提供 | servlet-api（Servlet服务器内置了相关的jar，所以运行时不需要，但是写servlet时需要继承HttpServlet，所以编译时需要） |
 
-### SNAPSHOT
+## SNAPSHOT
 
 对于某个依赖，Maven只需要3个变量即可唯一确定某个jar包：
 
@@ -38,7 +38,7 @@ Maven定义了几种依赖关系，分别是`compile`、`test`、`runtime`、`pr
 
 但是对于处于开发中的依赖，不可能每次修改jar都发布一个新版本，所以需要一个机制来实现不用发布新版本，Maven也能拉取到依赖的最新版本，这个机制就是SNAPSHOT（快照），在`<version>`中以`-SNAPSHOT`结尾的版本号会被Maven视为开发版本，开发版本每次都会重复下载。
 
-### 依赖管理
+## 依赖管理
 
 引入依赖时可能需要考虑一些额外情况，此时就要用到`<dependency>`下的一些子标签。
 
